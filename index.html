@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Free App Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="box">
+  <h2>Login</h2>
+  <input id="user" placeholder="Username">
+  <input id="pass" type="password" placeholder="Password">
+  <button onclick="login()">Login</button>
+
+  <div id="chat" style="display:none;">
+    <h3>AI Chat</h3>
+    <input id="msg" placeholder="Ask anything...">
+    <button onclick="sendMsg()">Send</button>
+    <p id="reply"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
